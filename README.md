@@ -2,7 +2,7 @@
 
 A modern, intuitive talent management system built with React and Vite. TalentFlow streamlines the hiring process with drag-and-drop candidate management, comprehensive job tracking, and powerful assessment tools.
 
-![TalentFlow Demo](https://68dff538f4a67617624536a7--euphonious-druid-8d45af.netlify.app/)
+ This is the project link :(https://68dff538f4a67617624536a7--euphonious-druid-8d45af.netlify.app/)
 
 ## ✨ Features
 
